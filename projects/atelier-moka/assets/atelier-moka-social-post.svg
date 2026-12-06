@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+<rect width="1080" height="1080" fill="#24352D"/>
+<circle cx="540" cy="380" r="205" fill="#F7F1E8"/>
+<path d="M445 295h190M540 295v220M655 295v220M655 295l75 0M655 405h60" fill="none" stroke="#24352D" stroke-width="21" stroke-linecap="round"/>
+<path d="M740 290c-30 28-30 62 0 90 30 28 30 62 0 90" fill="none" stroke="#C66A45" stroke-width="17" stroke-linecap="round"/>
+<text x="540" y="710" text-anchor="middle" font-family="Georgia,serif" font-size="78" fill="#F7F1E8">Le bonheur</text>
+<text x="540" y="800" text-anchor="middle" font-family="Georgia,serif" font-size="78" font-style="italic" fill="#E3A17F">tient dans une tasse.</text>
+<text x="540" y="900" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" letter-spacing="7" fill="#F7F1E8">ATELIER MOKA</text>
+</svg>

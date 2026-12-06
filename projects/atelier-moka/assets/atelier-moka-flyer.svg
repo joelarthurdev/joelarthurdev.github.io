@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<rect width="1080" height="1350" fill="#F7F1E8"/>
+<rect x="42" y="42" width="996" height="1266" rx="28" fill="none" stroke="#D9C7B4" stroke-width="3"/>
+<circle cx="540" cy="285" r="150" fill="#24352D"/>
+<path d="M468 226h144M540 226v170M625 226v170M625 226l62 0M625 310h50" fill="none" stroke="#F7F1E8" stroke-width="18" stroke-linecap="round"/>
+<path d="M690 225c-25 23-25 51 0 74 25 23 25 51 0 74" fill="none" stroke="#C66A45" stroke-width="14" stroke-linecap="round"/>
+<text x="540" y="525" text-anchor="middle" font-family="Georgia,serif" font-size="74" font-weight="bold" fill="#24352D">ATELIER MOKA</text>
+<text x="540" y="585" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" letter-spacing="9" fill="#9A674F">CAFÉ · PÂTISSERIE</text>
+<path d="M210 650H870" stroke="#C66A45" stroke-width="3"/>
+<text x="540" y="765" text-anchor="middle" font-family="Georgia,serif" font-size="76" fill="#24352D">Une pause,</text>
+<text x="540" y="855" text-anchor="middle" font-family="Georgia,serif" font-size="76" font-style="italic" fill="#C66A45">faite avec amour.</text>
+<text x="540" y="940" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" fill="#4D5149">Cafés soigneusement préparés · Pâtisseries du jour</text>
+<text x="540" y="1000" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" fill="#4D5149">Une adresse chaleureuse pour ralentir et savourer.</text>
+<rect x="310" y="1080" width="460" height="92" rx="46" fill="#C66A45"/>
+<text x="540" y="1139" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" font-weight="bold" letter-spacing="2" fill="#FFFFFF">VENEZ NOUS VOIR</text>
+<text x="540" y="1230" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#777066">MARQUE CONCEPTUELLE · PROJET DE PORTFOLIO</text>
+</svg>

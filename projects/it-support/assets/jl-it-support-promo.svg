@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<rect width="1080" height="1350" fill="#F7F5F0"/>
+<circle cx="870" cy="180" r="260" fill="#FFB27A" opacity=".26"/>
+<rect x="90" y="100" width="900" height="1150" rx="40" fill="#183B56"/>
+<text x="155" y="215" font-family="Arial,sans-serif" font-size="27" letter-spacing="5" fill="#FFB27A">JL INNOVATION GROUP</text>
+<text x="155" y="420" font-family="Arial,sans-serif" font-size="92" font-weight="bold" fill="#F7F5F0">TECH HELP,</text>
+<text x="155" y="525" font-family="Arial,sans-serif" font-size="92" font-weight="bold" fill="#FFB27A">MADE SIMPLE.</text>
+<rect x="155" y="610" width="770" height="3" fill="#F47735"/>
+<text x="155" y="710" font-family="Arial,sans-serif" font-size="34" fill="#F7F5F0">Computer setup · Software · Basic troubleshooting</text>
+<text x="155" y="775" font-family="Arial,sans-serif" font-size="34" fill="#F7F5F0">Digital organization · Friendly guidance</text>
+<g transform="translate(155 875)">
+<rect width="770" height="200" rx="24" fill="#F7F5F0"/>
+<rect x="38" y="38" width="190" height="124" rx="12" fill="#202124"/>
+<rect x="52" y="52" width="162" height="94" rx="5" fill="#FFB27A"/>
+<path d="M95 175h75M135 160v15" stroke="#202124" stroke-width="12" stroke-linecap="round"/>
+<text x="270" y="85" font-family="Arial,sans-serif" font-size="32" font-weight="bold" fill="#183B56">Clear steps. Honest advice.</text>
+<text x="270" y="130" font-family="Arial,sans-serif" font-size="25" fill="#5F6870">Support that puts people first.</text>
+</g>
+<text x="155" y="1165" font-family="Arial,sans-serif" font-size="23" fill="#DDE7ED">SERVICE CONCEPT · PORTFOLIO DEMONSTRATION</text>
+</rect></svg>
